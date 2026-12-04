@@ -1,0 +1,412 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f7faf8;
+    color: #17251e;
+}
+
+/* NAVBAR */
+
+.navbar {
+    height: 75px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8%;
+    border-bottom: 1px solid #e5eee8;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #176b50;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #45564c;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #176b50;
+}
+
+.nav-btn {
+    background: #176b50;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 440px;
+    padding: 70px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(120deg, #edf6ef, #f9fcf9);
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.subtitle {
+    color: #176b50;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 18px 0;
+    letter-spacing: -1.5px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #176b50;
+}
+
+.description {
+    color: #718078;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    font-size: 180px;
+}
+
+
+/* SEARCH BOX */
+
+.search-box {
+    display: flex;
+    background: white;
+    padding: 7px;
+    border-radius: 10px;
+    max-width: 520px;
+    border: 1px solid #dce8df;
+    box-shadow: 0 8px 25px #173d2510;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 12px;
+    font-size: 13px;
+    font-family: inherit;
+}
+
+.search-box button {
+    background: #176b50;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.search-box button:hover {
+    background: #10523b;
+}
+
+.search-box button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.popular {
+    margin-top: 15px;
+    font-size: 11px;
+    color: #87938b;
+}
+
+.quick-search {
+    border: none;
+    background: transparent;
+    color: #176b50;
+    font-weight: 700;
+    cursor: pointer;
+    margin-left: 5px;
+    font-family: inherit;
+}
+
+
+/* EXPLORE SECTION */
+
+.explore-section {
+    padding: 65px 9%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.section-heading p:last-child {
+    color: #87938b;
+    font-size: 12px;
+}
+
+.message {
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: #edf5ef;
+    color: #176b50;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.message.error {
+    color: #b42318;
+    background: #fff0ef;
+}
+
+
+/* COUNTRY GRID */
+
+.country-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(260px, 1fr)
+    );
+    gap: 22px;
+}
+
+
+/* COUNTRY CARD */
+
+.country-card {
+    background: white;
+    border: 1px solid #e4ece6;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px #183d2508;
+    transition: 0.3s;
+}
+
+.country-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px #183d2515;
+}
+
+.card-head {
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.flag {
+    width: 75px;
+    height: 52px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #e5e5e5;
+}
+
+.country-name {
+    font-size: 18px;
+}
+
+.native-name {
+    font-size: 10px;
+    color: #87938b;
+    margin-top: 4px;
+}
+
+
+/* COUNTRY DETAILS */
+
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding: 20px;
+    border-top: 1px solid #edf0ed;
+}
+
+.detail small {
+    display: block;
+    color: #91a097;
+    font-size: 9px;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.detail strong {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+
+/* WEATHER SECTION */
+
+.weather-area {
+    padding: 0 20px 20px;
+}
+
+.weather-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #176b50;
+    color: white;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.weather-button:hover {
+    background: #10523b;
+}
+
+.weather-button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.weather-result {
+    background: #edf6ef;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.weather-result strong {
+    font-size: 23px;
+}
+
+.weather-result .muted {
+    color: #718078;
+    font-size: 11px;
+}
+
+
+/* ABOUT SECTION */
+
+.about-section {
+    text-align: center;
+    padding: 45px 20px;
+    margin: 0 9% 60px;
+    background: #edf6ef;
+    border-radius: 12px;
+}
+
+.about-section h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.about-section p {
+    font-size: 12px;
+    color: #718078;
+    line-height: 1.8;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #14271f;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #bdc9c0;
+    font-size: 12px;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 10px;
+    color: #87958b;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        padding: 45px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-image {
+        display: none;
+    }
+
+    .explore-section {
+        padding: 45px 6%;
+    }
+
+    .about-section {
+        margin: 0 6% 40px;
+    }
+
+    .search-box button {
+        padding: 10px 13px;
+    }
+
+    .country-grid {
+        grid-template-columns: 1fr;
+    }
+}
